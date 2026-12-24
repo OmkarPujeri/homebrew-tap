@@ -10,7 +10,7 @@ cask "rustykit" do
   desc "547 native, offline-first developer & file utilities"
   homepage "https://github.com/OmkarPujeri/rustykit"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "rustyKit.app"
 
