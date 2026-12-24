@@ -2,8 +2,8 @@ cask "rustykit" do
   arch arm: "aarch64", intel: "x64"
 
   version "0.1.0"
-  sha256 arm:   "076a2c03d1abd79fe5e96dde552b0a03afadfe72199ff9b232173539fe2a99f4",
-         intel: "37456b0fa9f1b54b5f036bf48eaeae14569ce15adf246189721ac812d81280e7"
+  sha256 arm:   "9830c5d71e21fd0307917e63138e44dff5321f8ceb945667839452b849fcb936",
+         intel: "de832ff83b02760f803d92a10b81a4236a688c65138b82dfa9bc5cdb7eff67cf"
 
   url "https://github.com/OmkarPujeri/rustykit/releases/download/v#{version}/rustyKit_#{version}_#{arch}.dmg"
   name "rustyKit"
